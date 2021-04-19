@@ -9,42 +9,42 @@
 ### 응답 포맷
 ```json
 {
-  'mainList' : [
+  "mainList" : [
      {
-        'id' : 0,
-        'name' : "맛있는 치킨",
-        'description' : "편식하는 아이도 좋아하는 무언가",
-        'normalPrice' : 5000,
-        'salePrice' : 5000,
-        'eventBadgeList' : [
-           { 'name' : "이벤트 특가", 'colorHex' : 'A86455' }, 
-           { 'name' : "런칭 특가", 'colorHex' : 'B82455' }
+        "id" : 0,
+        "name" : "맛있는 치킨",
+        "description" : "편식하는 아이도 좋아하는 무언가",
+        "normalPrice" : 5000,
+        "salePrice" : 5000,
+        "eventBadgeList" : [
+           { "name" : "이벤트 특가", "colorHex" : "A86455" }, 
+           { "name" : "런칭 특가", "colorHex" : "B82455" }
         ]
      }
   ],
   'soupList' : [
      {
-        'id' : 0,
-        'name' : "맛있는 순대국",
-        'description' : "편식하는 아이도 좋아하는 순대국",
-        'normalPrice' : 5000,
-        'salePrice' : 5000,
-        'eventBadgeList' : [
-           { 'name' : "이벤트 특가", 'colorHex' : 'A86455' }, 
-           { 'name' : "런칭 특가", 'colorHex' : 'B82455' }
+        "id" : 0,
+        "name" : "맛있는 국물",
+        "description" : "편식하는 아이도 좋아하는 무언가",
+        "normalPrice" : 5000,
+        "salePrice" : 5000,
+        "eventBadgeList" : [
+           { "name" : "이벤트 특가", "colorHex" : "A86455" }, 
+           { "name" : "런칭 특가", "colorHex" : "B82455" }
         ]
      }
   ],
   'sideList' : [
      {
-        'id' : 0,
-        'name' : "맛있는 반찬",
-        'description' : "편식하는 아이도 좋아하는 반찬",
-        'normalPrice' : 5000,
-        'salePrice' : 5000,
-        'eventBadgeList' : [
-           { 'name' : "이벤트 특가", 'colorHex' : 'A86455' }, 
-           { 'name' : "런칭 특가", 'colorHex' : 'B82455' }
+        "id" : 0,
+        "name" : "맛있는 반찬",
+        "description" : "편식하는 아이도 좋아하는 무언가",
+        "normalPrice" : 5000,
+        "salePrice" : 5000,
+        "eventBadgeList" : [
+           { "name" : "이벤트 특가", "colorHex" : "A86455" }, 
+           { "name" : "런칭 특가", "colorHex" : "B82455" }
         ]
      }
   ]
