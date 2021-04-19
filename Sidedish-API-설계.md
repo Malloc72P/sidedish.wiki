@@ -22,7 +22,7 @@
         ]
      }
   ],
-  'soupList' : [
+  "soupList" : [
      {
         "id" : 0,
         "name" : "맛있는 국물",
@@ -35,7 +35,7 @@
         ]
      }
   ],
-  'sideList' : [
+  "sideList" : [
      {
         "id" : 0,
         "name" : "맛있는 반찬",
