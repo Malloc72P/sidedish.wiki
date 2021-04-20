@@ -51,7 +51,7 @@
            { "name" : "런칭 특가", "colorHex" : "B82455" }
         ],
         "pointRate" : 1,
-        "stock" : 3,
+        "isPurchasable" : true,
         "delivery_info" : "서울 경기 새벽배송 / 전국택배 (제주 및 도서산간 불가) [월 · 화 · 수 · 목 · 금 · 토] 수령 가능한 상품입니다.",
         "delivery_fee": "2,500원 (40,000원 이상 구매 시 무료)"
      }
