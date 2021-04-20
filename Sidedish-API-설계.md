@@ -66,6 +66,7 @@
 |     국물요리     |     POST     | /soup/:id |
 |     반찬     |     POST     | /side/:id |
 
+요청 Body 포맷 : application/json
 | 요청 필드 이름 |  예시값  |
 | :---------: | :---: |
 |     quantity     | 3 |
